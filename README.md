@@ -61,12 +61,18 @@ same day.
 
 ## What we make
 
+- **[Kinetic](https://github.com/Veloresearch/kinetic)**: the open engine for running AI on your own computer.
 - **[Impulse](https://github.com/Veloresearch/impulse)**: run AI models on your own computer.
 - **[Momentum](https://veloresearch.com/momentum)**: memory for local models.
 
 More is on the way.
 
 ## Now
+
+[![Kinetic](https://img.shields.io/github/v/release/Veloresearch/kinetic?label=Kinetic&color=E2AC80&labelColor=1C1A1F&style=flat-square)](https://github.com/Veloresearch/kinetic/releases/latest)
+[![Stars](https://img.shields.io/github/stars/Veloresearch/kinetic?color=E2AC80&labelColor=1C1A1F&logo=github&logoColor=white&style=flat-square)](https://github.com/Veloresearch/kinetic/stargazers)
+[![PyPI](https://img.shields.io/pypi/v/kinetic-engine?label=pip%20install%20kinetic-engine&color=E2AC80&labelColor=1C1A1F&style=flat-square)](https://pypi.org/project/kinetic-engine/)
+[![Kinetic report](https://img.shields.io/badge/research-Kinetic_report-E2AC80?labelColor=1C1A1F&style=flat-square)](https://veloresearch.com/research/kinetic)
 
 [![Impulse](https://img.shields.io/github/v/release/Veloresearch/impulse?include_prereleases&label=Impulse&color=7A6688&labelColor=1C1A1F&style=flat-square)](https://github.com/Veloresearch/impulse/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/Veloresearch/impulse/total?label=downloads&color=7A6688&labelColor=1C1A1F&style=flat-square)](https://github.com/Veloresearch/impulse/releases)
