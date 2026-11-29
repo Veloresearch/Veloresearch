@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/brand/velocity-crew-dark.svg">
-  <img alt="Velocity. An independent AI company." src="assets/brand/velocity-crew-light.svg" width="100%">
-</picture>
+<img alt="Velocity. An independent AI company." src="assets/brand/velocity-banner.jpg" width="100%">
 
 <div align="center">
 
