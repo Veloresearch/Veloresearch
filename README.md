@@ -1,4 +1,4 @@
-<img alt="Velocity. An independent AI company." src="assets/brand/velocity-banner.jpg" width="100%">
+<img alt="Velocity. An independent AI company." src="assets/brand/velocity-banner.png" width="100%">
 
 <div align="center">
 
